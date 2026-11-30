@@ -34,5 +34,20 @@ namespace Productos_del_DB
 		{
 			
 		}
+		
+		void Label2Click(object sender, EventArgs e)
+		{
+			
+		}
+		
+		void Button1Click(object sender, EventArgs e)
+		{
+			if(textBox1.Text.ToString() == "1234")
+			{
+				Form1 main = new Form1();
+				main.Show();
+				this.Hide();
+			}
+		}
 	}
 }
