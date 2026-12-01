@@ -92,7 +92,7 @@ namespace Productos_del_DB
 			// 
 			// btnGuardar
 			// 
-			this.btnGuardar.Location = new System.Drawing.Point(86, 249);
+			this.btnGuardar.Location = new System.Drawing.Point(27, 249);
 			this.btnGuardar.Name = "btnGuardar";
 			this.btnGuardar.Size = new System.Drawing.Size(75, 23);
 			this.btnGuardar.TabIndex = 5;
@@ -102,11 +102,11 @@ namespace Productos_del_DB
 			// 
 			// btnSalir
 			// 
-			this.btnSalir.Location = new System.Drawing.Point(212, 249);
+			this.btnSalir.Location = new System.Drawing.Point(237, 249);
 			this.btnSalir.Name = "btnSalir";
 			this.btnSalir.Size = new System.Drawing.Size(75, 23);
 			this.btnSalir.TabIndex = 6;
-			this.btnSalir.Text = "Salir";
+			this.btnSalir.Text = "Cancelar";
 			this.btnSalir.UseVisualStyleBackColor = true;
 			this.btnSalir.Click += new System.EventHandler(this.BtnSalirClick);
 			// 
@@ -114,6 +114,7 @@ namespace Productos_del_DB
 			// 
 			this.txtClave.Location = new System.Drawing.Point(106, 13);
 			this.txtClave.Name = "txtClave";
+			this.txtClave.ReadOnly = true;
 			this.txtClave.Size = new System.Drawing.Size(100, 20);
 			this.txtClave.TabIndex = 7;
 			// 

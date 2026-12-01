@@ -47,5 +47,16 @@ namespace Productos_del_DB
 			info.Show();
 			this.Hide();
 		}
+		
+		void BaseDeDatosToolStripMenuItemClick(object sender, EventArgs e)
+		{
+			Productos list = new Productos();
+			list.Show();
+		}
+		
+		void PictureBox1Click(object sender, EventArgs e)
+		{
+			
+		}
 	}
 }

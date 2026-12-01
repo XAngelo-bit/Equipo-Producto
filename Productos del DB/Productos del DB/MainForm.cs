@@ -48,6 +48,9 @@ namespace Productos_del_DB
 				main.Show();
 				this.Hide();
 			}
+			else{
+				MessageBox.Show("La Contraseña es incorrecta","Error",MessageBoxButtons.OK,MessageBoxIcon.Error);
+			}
 		}
 	}
 }

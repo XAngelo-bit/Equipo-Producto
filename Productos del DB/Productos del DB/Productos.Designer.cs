@@ -60,11 +60,11 @@ namespace Productos_del_DB
 									this.Column3,
 									this.Column4,
 									this.Column5});
-			this.dgvProductos.Location = new System.Drawing.Point(12, 33);
+			this.dgvProductos.Location = new System.Drawing.Point(12, 53);
 			this.dgvProductos.MultiSelect = false;
 			this.dgvProductos.Name = "dgvProductos";
 			this.dgvProductos.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-			this.dgvProductos.Size = new System.Drawing.Size(536, 150);
+			this.dgvProductos.Size = new System.Drawing.Size(536, 189);
 			this.dgvProductos.TabIndex = 0;
 			// 
 			// Column1
@@ -99,7 +99,7 @@ namespace Productos_del_DB
 			// 
 			// btnAgregar
 			// 
-			this.btnAgregar.Location = new System.Drawing.Point(41, 232);
+			this.btnAgregar.Location = new System.Drawing.Point(12, 11);
 			this.btnAgregar.Name = "btnAgregar";
 			this.btnAgregar.Size = new System.Drawing.Size(75, 23);
 			this.btnAgregar.TabIndex = 1;
@@ -109,7 +109,7 @@ namespace Productos_del_DB
 			// 
 			// btnEditar
 			// 
-			this.btnEditar.Location = new System.Drawing.Point(215, 231);
+			this.btnEditar.Location = new System.Drawing.Point(112, 11);
 			this.btnEditar.Name = "btnEditar";
 			this.btnEditar.Size = new System.Drawing.Size(75, 23);
 			this.btnEditar.TabIndex = 2;
@@ -119,7 +119,7 @@ namespace Productos_del_DB
 			// 
 			// btnEliminar
 			// 
-			this.btnEliminar.Location = new System.Drawing.Point(386, 230);
+			this.btnEliminar.Location = new System.Drawing.Point(210, 11);
 			this.btnEliminar.Name = "btnEliminar";
 			this.btnEliminar.Size = new System.Drawing.Size(75, 23);
 			this.btnEliminar.TabIndex = 3;
@@ -129,7 +129,7 @@ namespace Productos_del_DB
 			// 
 			// btnSalir
 			// 
-			this.btnSalir.Location = new System.Drawing.Point(470, 280);
+			this.btnSalir.Location = new System.Drawing.Point(473, 11);
 			this.btnSalir.Name = "btnSalir";
 			this.btnSalir.Size = new System.Drawing.Size(75, 23);
 			this.btnSalir.TabIndex = 4;
@@ -141,7 +141,7 @@ namespace Productos_del_DB
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(572, 315);
+			this.ClientSize = new System.Drawing.Size(562, 254);
 			this.Controls.Add(this.btnSalir);
 			this.Controls.Add(this.btnEliminar);
 			this.Controls.Add(this.btnEditar);
