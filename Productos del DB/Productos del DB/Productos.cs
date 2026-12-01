@@ -83,7 +83,7 @@ namespace Productos_del_DB
 		   if (dgvProductos.SelectedRows.Count > 0)
            {
              int fila = dgvProductos.SelectedRows[0].Index;
-             DialogResult respuesta = MessageBox.Show("¿Desea eliminar el producto?","Eliminar", MessageBoxButtons.YesNo);
+             DialogResult respuesta = MessageBox.Show("¿Desear eliminar el producto?","Eliminad", MessageBoxButtons.YesNo);
              
              if (respuesta == DialogResult.Yes)
              {
@@ -94,7 +94,9 @@ namespace Productos_del_DB
 		
 		void BtnSalirClick(object sender, EventArgs e)
 		{
-			Application.Exit();
+			Form1 main = new Form1();
+			this.Hide();
+			main.Show();
 		}
 	}
 }

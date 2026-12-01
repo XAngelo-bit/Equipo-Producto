@@ -39,22 +39,22 @@ namespace Productos_del_DB
 		}
 		
 		public FrmEdit(bool editar, string clave, string nombre, string precio, string descuento, string stock):this()
-         {
-             txtClave.Text = clave;
-             txtNombre.Text = nombre;
-             txtPrecio.Text = precio;
-             txtDescuento.Text = descuento;
-             txtStock.Text = stock;
+        {
+            txtClave.Text = clave;
+            txtNombre.Text = nombre;
+            txtPrecio.Text = precio;
+            txtDescuento.Text = descuento;
+            txtStock.Text = stock;
              
-             if (editar == true)
-             {
-                 this.Text = "Editar producto";
-             }
-             else
-             {
-                 this.Text = "Agregar producto";
-             }
-         }
+            if (editar == true)
+            {
+               this.Text = "Editar producto";
+            }
+            else
+            {
+               this.Text = "Agregar producto";
+            }
+        }
 		
 		void BtnGuardarClick(object sender, EventArgs e)
 		{
@@ -71,14 +71,14 @@ namespace Productos_del_DB
              	StockProducto = txtStock.Text;
  
  
-            	 this.DialogResult = DialogResult.OK;
+            	this.DialogResult = DialogResult.OK;
              	this.Close();
             }		
 		}
 		
 		void BtnSalirClick(object sender, EventArgs e)
 		{
-			Application.Exit();
+			this.Close();
 		}
 	}
 }
