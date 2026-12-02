@@ -36,6 +36,7 @@ namespace Productos_del_DB
 		/// </summary>
 		private void InitializeComponent()
 		{
+			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmEdit));
 			this.label1 = new System.Windows.Forms.Label();
 			this.label2 = new System.Windows.Forms.Label();
 			this.label3 = new System.Windows.Forms.Label();
@@ -52,7 +53,10 @@ namespace Productos_del_DB
 			// 
 			// label1
 			// 
-			this.label1.Location = new System.Drawing.Point(13, 13);
+			this.label1.BackColor = System.Drawing.Color.Transparent;
+			this.label1.Font = new System.Drawing.Font("Modern No. 20", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label1.ForeColor = System.Drawing.Color.Black;
+			this.label1.Location = new System.Drawing.Point(13, 72);
 			this.label1.Name = "label1";
 			this.label1.Size = new System.Drawing.Size(100, 23);
 			this.label1.TabIndex = 0;
@@ -60,7 +64,10 @@ namespace Productos_del_DB
 			// 
 			// label2
 			// 
-			this.label2.Location = new System.Drawing.Point(13, 62);
+			this.label2.BackColor = System.Drawing.Color.Transparent;
+			this.label2.Font = new System.Drawing.Font("Modern No. 20", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label2.ForeColor = System.Drawing.Color.Black;
+			this.label2.Location = new System.Drawing.Point(13, 121);
 			this.label2.Name = "label2";
 			this.label2.Size = new System.Drawing.Size(100, 23);
 			this.label2.TabIndex = 1;
@@ -68,7 +75,10 @@ namespace Productos_del_DB
 			// 
 			// label3
 			// 
-			this.label3.Location = new System.Drawing.Point(13, 104);
+			this.label3.BackColor = System.Drawing.Color.Transparent;
+			this.label3.Font = new System.Drawing.Font("Modern No. 20", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label3.ForeColor = System.Drawing.Color.Black;
+			this.label3.Location = new System.Drawing.Point(13, 163);
 			this.label3.Name = "label3";
 			this.label3.Size = new System.Drawing.Size(100, 23);
 			this.label3.TabIndex = 2;
@@ -76,7 +86,10 @@ namespace Productos_del_DB
 			// 
 			// label4
 			// 
-			this.label4.Location = new System.Drawing.Point(13, 150);
+			this.label4.BackColor = System.Drawing.Color.Transparent;
+			this.label4.Font = new System.Drawing.Font("Modern No. 20", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label4.ForeColor = System.Drawing.Color.Black;
+			this.label4.Location = new System.Drawing.Point(276, 165);
 			this.label4.Name = "label4";
 			this.label4.Size = new System.Drawing.Size(100, 23);
 			this.label4.TabIndex = 3;
@@ -84,7 +97,10 @@ namespace Productos_del_DB
 			// 
 			// label5
 			// 
-			this.label5.Location = new System.Drawing.Point(13, 191);
+			this.label5.BackColor = System.Drawing.Color.Transparent;
+			this.label5.Font = new System.Drawing.Font("Modern No. 20", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label5.ForeColor = System.Drawing.Color.Black;
+			this.label5.Location = new System.Drawing.Point(276, 206);
 			this.label5.Name = "label5";
 			this.label5.Size = new System.Drawing.Size(100, 23);
 			this.label5.TabIndex = 4;
@@ -92,9 +108,9 @@ namespace Productos_del_DB
 			// 
 			// btnGuardar
 			// 
-			this.btnGuardar.Location = new System.Drawing.Point(27, 249);
+			this.btnGuardar.Location = new System.Drawing.Point(13, 264);
 			this.btnGuardar.Name = "btnGuardar";
-			this.btnGuardar.Size = new System.Drawing.Size(75, 23);
+			this.btnGuardar.Size = new System.Drawing.Size(113, 29);
 			this.btnGuardar.TabIndex = 5;
 			this.btnGuardar.Text = "Guardar";
 			this.btnGuardar.UseVisualStyleBackColor = true;
@@ -102,9 +118,9 @@ namespace Productos_del_DB
 			// 
 			// btnSalir
 			// 
-			this.btnSalir.Location = new System.Drawing.Point(237, 249);
+			this.btnSalir.Location = new System.Drawing.Point(358, 264);
 			this.btnSalir.Name = "btnSalir";
-			this.btnSalir.Size = new System.Drawing.Size(75, 23);
+			this.btnSalir.Size = new System.Drawing.Size(113, 29);
 			this.btnSalir.TabIndex = 6;
 			this.btnSalir.Text = "Cancelar";
 			this.btnSalir.UseVisualStyleBackColor = true;
@@ -112,7 +128,7 @@ namespace Productos_del_DB
 			// 
 			// txtClave
 			// 
-			this.txtClave.Location = new System.Drawing.Point(106, 13);
+			this.txtClave.Location = new System.Drawing.Point(106, 72);
 			this.txtClave.Name = "txtClave";
 			this.txtClave.ReadOnly = true;
 			this.txtClave.Size = new System.Drawing.Size(100, 20);
@@ -120,28 +136,28 @@ namespace Productos_del_DB
 			// 
 			// txtNombre
 			// 
-			this.txtNombre.Location = new System.Drawing.Point(106, 62);
+			this.txtNombre.Location = new System.Drawing.Point(106, 121);
 			this.txtNombre.Name = "txtNombre";
 			this.txtNombre.Size = new System.Drawing.Size(100, 20);
 			this.txtNombre.TabIndex = 8;
 			// 
 			// txtPrecio
 			// 
-			this.txtPrecio.Location = new System.Drawing.Point(106, 106);
+			this.txtPrecio.Location = new System.Drawing.Point(106, 165);
 			this.txtPrecio.Name = "txtPrecio";
 			this.txtPrecio.Size = new System.Drawing.Size(100, 20);
 			this.txtPrecio.TabIndex = 9;
 			// 
 			// txtDescuento
 			// 
-			this.txtDescuento.Location = new System.Drawing.Point(106, 152);
+			this.txtDescuento.Location = new System.Drawing.Point(369, 167);
 			this.txtDescuento.Name = "txtDescuento";
 			this.txtDescuento.Size = new System.Drawing.Size(100, 20);
 			this.txtDescuento.TabIndex = 10;
 			// 
 			// txtStock
 			// 
-			this.txtStock.Location = new System.Drawing.Point(106, 191);
+			this.txtStock.Location = new System.Drawing.Point(369, 206);
 			this.txtStock.Name = "txtStock";
 			this.txtStock.Size = new System.Drawing.Size(100, 20);
 			this.txtStock.TabIndex = 11;
@@ -150,7 +166,9 @@ namespace Productos_del_DB
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(339, 284);
+			this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
+			this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+			this.ClientSize = new System.Drawing.Size(483, 305);
 			this.Controls.Add(this.txtStock);
 			this.Controls.Add(this.txtDescuento);
 			this.Controls.Add(this.txtPrecio);
