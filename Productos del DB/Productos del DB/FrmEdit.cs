@@ -80,5 +80,10 @@ namespace Productos_del_DB
 		{
 			this.Close();
 		}
+		
+		void TxtPrecioTextChanged(object sender, EventArgs e)
+		{
+			
+		}
 	}
 }

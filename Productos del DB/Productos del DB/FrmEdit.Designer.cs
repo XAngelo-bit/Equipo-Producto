@@ -56,7 +56,7 @@ namespace Productos_del_DB
 			this.label1.BackColor = System.Drawing.Color.Transparent;
 			this.label1.Font = new System.Drawing.Font("Modern No. 20", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.label1.ForeColor = System.Drawing.Color.Black;
-			this.label1.Location = new System.Drawing.Point(13, 72);
+			this.label1.Location = new System.Drawing.Point(7, 15);
 			this.label1.Name = "label1";
 			this.label1.Size = new System.Drawing.Size(100, 23);
 			this.label1.TabIndex = 0;
@@ -67,7 +67,7 @@ namespace Productos_del_DB
 			this.label2.BackColor = System.Drawing.Color.Transparent;
 			this.label2.Font = new System.Drawing.Font("Modern No. 20", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.label2.ForeColor = System.Drawing.Color.Black;
-			this.label2.Location = new System.Drawing.Point(13, 121);
+			this.label2.Location = new System.Drawing.Point(127, 15);
 			this.label2.Name = "label2";
 			this.label2.Size = new System.Drawing.Size(100, 23);
 			this.label2.TabIndex = 1;
@@ -78,7 +78,7 @@ namespace Productos_del_DB
 			this.label3.BackColor = System.Drawing.Color.Transparent;
 			this.label3.Font = new System.Drawing.Font("Modern No. 20", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.label3.ForeColor = System.Drawing.Color.Black;
-			this.label3.Location = new System.Drawing.Point(13, 163);
+			this.label3.Location = new System.Drawing.Point(7, 49);
 			this.label3.Name = "label3";
 			this.label3.Size = new System.Drawing.Size(100, 23);
 			this.label3.TabIndex = 2;
@@ -89,7 +89,7 @@ namespace Productos_del_DB
 			this.label4.BackColor = System.Drawing.Color.Transparent;
 			this.label4.Font = new System.Drawing.Font("Modern No. 20", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.label4.ForeColor = System.Drawing.Color.Black;
-			this.label4.Location = new System.Drawing.Point(276, 165);
+			this.label4.Location = new System.Drawing.Point(132, 52);
 			this.label4.Name = "label4";
 			this.label4.Size = new System.Drawing.Size(100, 23);
 			this.label4.TabIndex = 3;
@@ -100,7 +100,7 @@ namespace Productos_del_DB
 			this.label5.BackColor = System.Drawing.Color.Transparent;
 			this.label5.Font = new System.Drawing.Font("Modern No. 20", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.label5.ForeColor = System.Drawing.Color.Black;
-			this.label5.Location = new System.Drawing.Point(276, 206);
+			this.label5.Location = new System.Drawing.Point(278, 52);
 			this.label5.Name = "label5";
 			this.label5.Size = new System.Drawing.Size(100, 23);
 			this.label5.TabIndex = 4;
@@ -108,7 +108,7 @@ namespace Productos_del_DB
 			// 
 			// btnGuardar
 			// 
-			this.btnGuardar.Location = new System.Drawing.Point(13, 264);
+			this.btnGuardar.Location = new System.Drawing.Point(38, 264);
 			this.btnGuardar.Name = "btnGuardar";
 			this.btnGuardar.Size = new System.Drawing.Size(113, 29);
 			this.btnGuardar.TabIndex = 5;
@@ -118,7 +118,7 @@ namespace Productos_del_DB
 			// 
 			// btnSalir
 			// 
-			this.btnSalir.Location = new System.Drawing.Point(358, 264);
+			this.btnSalir.Location = new System.Drawing.Point(236, 264);
 			this.btnSalir.Name = "btnSalir";
 			this.btnSalir.Size = new System.Drawing.Size(113, 29);
 			this.btnSalir.TabIndex = 6;
@@ -128,38 +128,39 @@ namespace Productos_del_DB
 			// 
 			// txtClave
 			// 
-			this.txtClave.Location = new System.Drawing.Point(106, 72);
+			this.txtClave.Location = new System.Drawing.Point(61, 18);
 			this.txtClave.Name = "txtClave";
 			this.txtClave.ReadOnly = true;
-			this.txtClave.Size = new System.Drawing.Size(100, 20);
+			this.txtClave.Size = new System.Drawing.Size(60, 20);
 			this.txtClave.TabIndex = 7;
 			// 
 			// txtNombre
 			// 
-			this.txtNombre.Location = new System.Drawing.Point(106, 121);
+			this.txtNombre.Location = new System.Drawing.Point(212, 15);
 			this.txtNombre.Name = "txtNombre";
-			this.txtNombre.Size = new System.Drawing.Size(100, 20);
+			this.txtNombre.Size = new System.Drawing.Size(166, 20);
 			this.txtNombre.TabIndex = 8;
 			// 
 			// txtPrecio
 			// 
-			this.txtPrecio.Location = new System.Drawing.Point(106, 165);
+			this.txtPrecio.Location = new System.Drawing.Point(71, 52);
 			this.txtPrecio.Name = "txtPrecio";
-			this.txtPrecio.Size = new System.Drawing.Size(100, 20);
+			this.txtPrecio.Size = new System.Drawing.Size(50, 20);
 			this.txtPrecio.TabIndex = 9;
+			this.txtPrecio.TextChanged += new System.EventHandler(this.TxtPrecioTextChanged);
 			// 
 			// txtDescuento
 			// 
-			this.txtDescuento.Location = new System.Drawing.Point(369, 167);
+			this.txtDescuento.Location = new System.Drawing.Point(226, 55);
 			this.txtDescuento.Name = "txtDescuento";
-			this.txtDescuento.Size = new System.Drawing.Size(100, 20);
+			this.txtDescuento.Size = new System.Drawing.Size(35, 20);
 			this.txtDescuento.TabIndex = 10;
 			// 
 			// txtStock
 			// 
-			this.txtStock.Location = new System.Drawing.Point(369, 206);
+			this.txtStock.Location = new System.Drawing.Point(336, 55);
 			this.txtStock.Name = "txtStock";
-			this.txtStock.Size = new System.Drawing.Size(100, 20);
+			this.txtStock.Size = new System.Drawing.Size(42, 20);
 			this.txtStock.TabIndex = 11;
 			// 
 			// FrmEdit
@@ -168,7 +169,7 @@ namespace Productos_del_DB
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
 			this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-			this.ClientSize = new System.Drawing.Size(483, 305);
+			this.ClientSize = new System.Drawing.Size(397, 305);
 			this.Controls.Add(this.txtStock);
 			this.Controls.Add(this.txtDescuento);
 			this.Controls.Add(this.txtPrecio);
