@@ -95,8 +95,7 @@ namespace Productos_del_DB
 		void BtnSalirClick(object sender, EventArgs e)
 		{
 			Form1 main = new Form1();
-			this.Hide();
-			main.Show();
+			this.Close();
 		}
 	}
 }
