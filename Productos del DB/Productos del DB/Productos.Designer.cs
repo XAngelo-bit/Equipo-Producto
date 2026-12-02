@@ -99,7 +99,7 @@ namespace Productos_del_DB
 			// 
 			// btnAgregar
 			// 
-			this.btnAgregar.BackColor = System.Drawing.Color.White;
+			this.btnAgregar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
 			this.btnAgregar.Font = new System.Drawing.Font("Modern No. 20", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.btnAgregar.Location = new System.Drawing.Point(12, 11);
 			this.btnAgregar.Name = "btnAgregar";
@@ -111,7 +111,7 @@ namespace Productos_del_DB
 			// 
 			// btnEditar
 			// 
-			this.btnEditar.BackColor = System.Drawing.Color.White;
+			this.btnEditar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
 			this.btnEditar.Font = new System.Drawing.Font("Modern No. 20", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.btnEditar.Location = new System.Drawing.Point(119, 11);
 			this.btnEditar.Name = "btnEditar";
@@ -123,7 +123,7 @@ namespace Productos_del_DB
 			// 
 			// btnEliminar
 			// 
-			this.btnEliminar.BackColor = System.Drawing.Color.White;
+			this.btnEliminar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
 			this.btnEliminar.Font = new System.Drawing.Font("Modern No. 20", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.btnEliminar.Location = new System.Drawing.Point(231, 11);
 			this.btnEliminar.Name = "btnEliminar";
@@ -135,7 +135,7 @@ namespace Productos_del_DB
 			// 
 			// btnSalir
 			// 
-			this.btnSalir.BackColor = System.Drawing.Color.White;
+			this.btnSalir.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
 			this.btnSalir.Font = new System.Drawing.Font("Modern No. 20", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.btnSalir.Location = new System.Drawing.Point(473, 11);
 			this.btnSalir.Name = "btnSalir";
