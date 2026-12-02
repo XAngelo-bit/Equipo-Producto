@@ -99,48 +99,57 @@ namespace Productos_del_DB
 			// 
 			// btnAgregar
 			// 
+			this.btnAgregar.BackColor = System.Drawing.Color.White;
+			this.btnAgregar.Font = new System.Drawing.Font("Modern No. 20", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.btnAgregar.Location = new System.Drawing.Point(12, 11);
 			this.btnAgregar.Name = "btnAgregar";
-			this.btnAgregar.Size = new System.Drawing.Size(75, 23);
+			this.btnAgregar.Size = new System.Drawing.Size(94, 23);
 			this.btnAgregar.TabIndex = 1;
 			this.btnAgregar.Text = "Agregar";
-			this.btnAgregar.UseVisualStyleBackColor = true;
+			this.btnAgregar.UseVisualStyleBackColor = false;
 			this.btnAgregar.Click += new System.EventHandler(this.BtnAgregarClick);
 			// 
 			// btnEditar
 			// 
-			this.btnEditar.Location = new System.Drawing.Point(112, 11);
+			this.btnEditar.BackColor = System.Drawing.Color.White;
+			this.btnEditar.Font = new System.Drawing.Font("Modern No. 20", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.btnEditar.Location = new System.Drawing.Point(119, 11);
 			this.btnEditar.Name = "btnEditar";
-			this.btnEditar.Size = new System.Drawing.Size(75, 23);
+			this.btnEditar.Size = new System.Drawing.Size(94, 23);
 			this.btnEditar.TabIndex = 2;
 			this.btnEditar.Text = "Editar";
-			this.btnEditar.UseVisualStyleBackColor = true;
+			this.btnEditar.UseVisualStyleBackColor = false;
 			this.btnEditar.Click += new System.EventHandler(this.BtnEditarClick);
 			// 
 			// btnEliminar
 			// 
-			this.btnEliminar.Location = new System.Drawing.Point(210, 11);
+			this.btnEliminar.BackColor = System.Drawing.Color.White;
+			this.btnEliminar.Font = new System.Drawing.Font("Modern No. 20", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.btnEliminar.Location = new System.Drawing.Point(231, 11);
 			this.btnEliminar.Name = "btnEliminar";
-			this.btnEliminar.Size = new System.Drawing.Size(75, 23);
+			this.btnEliminar.Size = new System.Drawing.Size(94, 23);
 			this.btnEliminar.TabIndex = 3;
 			this.btnEliminar.Text = "Eliminar";
-			this.btnEliminar.UseVisualStyleBackColor = true;
+			this.btnEliminar.UseVisualStyleBackColor = false;
 			this.btnEliminar.Click += new System.EventHandler(this.BtnEliminarClick);
 			// 
 			// btnSalir
 			// 
+			this.btnSalir.BackColor = System.Drawing.Color.White;
+			this.btnSalir.Font = new System.Drawing.Font("Modern No. 20", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.btnSalir.Location = new System.Drawing.Point(473, 11);
 			this.btnSalir.Name = "btnSalir";
 			this.btnSalir.Size = new System.Drawing.Size(75, 23);
 			this.btnSalir.TabIndex = 4;
 			this.btnSalir.Text = "Salir";
-			this.btnSalir.UseVisualStyleBackColor = true;
+			this.btnSalir.UseVisualStyleBackColor = false;
 			this.btnSalir.Click += new System.EventHandler(this.BtnSalirClick);
 			// 
 			// Productos
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+			this.BackColor = System.Drawing.Color.Maroon;
 			this.ClientSize = new System.Drawing.Size(562, 254);
 			this.Controls.Add(this.btnSalir);
 			this.Controls.Add(this.btnEliminar);
