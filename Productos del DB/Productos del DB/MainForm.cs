@@ -42,14 +42,16 @@ namespace Productos_del_DB
 		
 		void Button1Click(object sender, EventArgs e)
 		{
-			if(textBox1.Text.ToString() == "1234")
+			if(textBox1.Text.ToString() == "1234" && textBox2.Text != "")
 			{
 				Form1 main = new Form1();
 				main.Show();
 				this.Hide();
 			}
 			else{
-				MessageBox.Show("La Contraseña es incorrecta","Error",MessageBoxButtons.OK,MessageBoxIcon.Error);
+				MessageBox.Show("La Contraseña es incorrecta y/o falta el Usuario","Error de Acceso",MessageBoxButtons.OK,MessageBoxIcon.Error);
+				textBox1.Clear();
+				textBox2.Clear();
 			}
 		}
 	}
